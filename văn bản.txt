@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Đỗ Quốc Anh Dz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .info {
+            margin-top: 20px;
+        }
+        .label {
+            font-weight: bold;
+        }
+        a {
+            color: #1877f2;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Giới thiệu bản thân</h1>
+        <p>Xin chào! Mình tên là <strong>Đỗ Quốc Anh Dz</strong>. Mình là một người yêu thích công nghệ, sáng tạo và luôn không ngừng học hỏi để phát triển bản thân mỗi ngày.</p>
+
+        <div class="info">
+            <p><span class="label">📍 Địa chỉ:</span> TP. Hồ Chí Minh, Việt Nam</p>
+            <p><span class="label">📧 Email:</span> quocexample@gmail.com</p>
+            <p><span class="label">📞 Số điện thoại:</span> 0901 234 567</p>
+            <p><span class="label">💼 Kỹ năng:</span> HTML, CSS, JavaScript, Python, Thiết kế UI/UX</p>
+            <p><span class="label">🎯 Mục tiêu:</span> Trở thành một người đa năng trong lĩnh vực công nghệ, có thể xây dựng những sản phẩm chất lượng, sáng tạo và hữu ích cho cộng đồng.</p>
+            <p><span class="label">🔗 Facebook:</span> 
+                <a href="https://www.facebook.com/share/19phcr7tga/?mibextid=wwXIfr" target="_blank">
+                    facebook.com/Đỗ Quốc Anh Dz
+                </a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
